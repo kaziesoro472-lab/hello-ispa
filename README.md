@@ -1,28 +1,24 @@
-# hello_ispa
+﻿# ISPA — Travaux pratiques et projet
 
-Application Flutter Hello ISPA (séance 1).
+Licence 3 — Sécurité Cloud & Zero Trust — 2026-2027
 
+## Travaux pratiques
 
+| TP | Thème | État |
+|---|---|---|
+| TP0 | Montage du laboratoire | Réalisé |
+| TP1 | Keycloak, SSO et MFA | Partiel |
+| TP2 | Durcissement et segmentation | Réalisé |
+| TP3 | Accès Zero Trust et OpenZiti | Réalisé |
+| TP4 | PKI, HTTPS, secrets et sauvegarde | Partiel |
+| TP5 | Conteneurs, Trivy et Kubernetes | Réalisé |
 
-![Capture](docs/capture.png)
+## Documentation
 
+Les dossiers docs/TP0 à docs/TP5 regroupent les exercices, corrections, commandes et preuves disponibles.
 
+Le TP6 (Wazuh) est exclu. Aucun mot de passe, secret ou clé privée ne doit être publié.
 
-## Exploration du projet
-- lib/main.dart : point d'entrée, code de l'interface
-- pubspec.yaml : configuration et dépendances
-- android/ : projet Android natif
-- test/ : tests automatiques
-- .gitignore : fichiers ignorés par Git
+## Application Flutter
 
-## Questions de compréhension
-1. Après un hot reload, le State reste en mémoire, donc le compteur garde sa valeur. Un hot restart relance l'application et recrée le State : le compteur repart à 0.
-2. HelloIspaApp ne change jamais (thème et page de départ), donc Stateless. AccueilPage contient une donnée qui change (_presents), donc Stateful.
-3. Sans setState(), la variable augmente mais Flutter n'est pas prévenu de redessiner l'écran : l'affichage ne change pas.
-
-## Séance 2 : pharmacies de garde
-Le fichier lib/main.dart contient maintenant l'exemple des pharmacies de garde (liste et filtre « De garde »).
-
-
-
-![Pharmacies](docs/capture2.png)
+Le dépôt contient également le projet Flutter Hello ISPA et ses premières séances.
