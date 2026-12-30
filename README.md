@@ -1,8 +1,8 @@
-﻿# ISPA — Travaux pratiques et projet
+# ISPA — Travaux pratiques et projets
 
-Licence 3 — Sécurité Cloud & Zero Trust — 2026-2027
+Licence 3 — 2026-2027
 
-## Travaux pratiques
+## 1. Sécurité Cloud & Zero Trust
 
 | TP | Thème | État |
 |---|---|---|
@@ -13,12 +13,13 @@ Licence 3 — Sécurité Cloud & Zero Trust — 2026-2027
 | TP4 | PKI, HTTPS, secrets et sauvegarde | Partiel |
 | TP5 | Conteneurs, Trivy et Kubernetes | Réalisé |
 
-## Documentation
+Les dossiers `docs/TP0` à `docs/TP5` contiennent les documentations et preuves disponibles.
 
-Les dossiers docs/TP0 à docs/TP5 regroupent les exercices, corrections, commandes et preuves disponibles.
+## 2. Application Flutter — Hello ISPA
 
+Projet indépendant des travaux Zero Trust.
+
+![Capture 1](docs/capture.png)
+
+![Capture 2](docs/capture2.png)
 Le TP6 (Wazuh) est exclu. Aucun mot de passe, secret ou clé privée ne doit être publié.
-
-## Application Flutter
-
-Le dépôt contient également le projet Flutter Hello ISPA et ses premières séances.
